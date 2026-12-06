@@ -6,3 +6,8 @@ workflows:
   nightly: false
   review-runs: false
   weekly: false
+checks:
+  accepted:
+    bot-permission: "The bot account owns this fixture repository, so it holds admin."
+    tag-protection: "The fixture publishes no tags; it exists only to exercise the generated workflows."
+    immutable-releases: "The fixture publishes no releases."
